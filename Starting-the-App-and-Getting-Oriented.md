@@ -1,0 +1,1 @@
+**Starting the app & getting oriented to the command line**
